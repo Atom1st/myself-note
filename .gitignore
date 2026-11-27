@@ -1,0 +1,19 @@
+# 依赖
+node_modules/
+
+# 打包产物（请到 GitHub Releases 下载）—— 只忽略仓库根目录的 dist，保留 vendor/dist
+/dist/
+*.blockmap
+builder-debug.yml
+
+# 运行时数据（每台机器各自生成）
+studio-data/
+.studio.json
+.studio-habit.json
+drafts/
+uploads/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
